@@ -39,6 +39,8 @@ def validate(text):
         errors.append("entry must name a price with cents")
     if "Dec 6 low" not in text:
         errors.append("entry must name the concrete level behind the call")
+    if re.search(r"\b(between|or|maybe|perhaps|could|range)\b", text, re.I):
+        errors.append("entry must commit to one exact number, no range or hedge")
     return errors
 
 

@@ -10,7 +10,7 @@ An entry for the make.fun competition **Prediction: Solana's Lowest Price in the
 
 > SOL bottoms at $56.40 in the next 24 hours as the seven-day slide extends into the FOMC hike, breaking the Dec 6 low of $56.49.
 
-One exact number, no range, no hedge. The call is anchored to a real level: SOL was trading near $59.80 at build time (Dec 8 ~06:12 PST), down about 17% over the past seven days, with daily lows stepping down ($58.94 on Dec 7, $56.49 on Dec 6, $53.02 on Dec 5). The FOMC meeting opens Dec 8 with a 25bp hike for Dec 9 already fully priced, so the slide has a live catalyst and a level to break. 133 characters, within the 1–180 gate.
+One exact number, no range, no hedge. The call is anchored to a real level: SOL was trading near $59.80 at build time (Dec 8 ~06:12 PST), down about 17% over the past seven days, with daily lows stepping down ($58.94 on Dec 7, $56.49 on Dec 6, $53.02 on Dec 5). The FOMC meeting opens Dec 8 with a 25bp hike for Dec 9 already fully priced, so the slide has a live catalyst and a level to break. 127 characters, within the 1–180 gate.
 
 ## Run
 
